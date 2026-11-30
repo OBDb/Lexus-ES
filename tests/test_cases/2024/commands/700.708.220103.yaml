@@ -9,10 +9,10 @@ test_cases:
     ES_ENG_ODO_UNIT: MI
   response: '7080762010302006606'
 - expected_values:
-    ES_ENG_ODO_RAW: 26315
-    ES_ENG_ODO_UNIT: MI
-  response: 70807620103020066CB
-- expected_values:
     ES_ENG_ODO_RAW: 27004
     ES_ENG_ODO_UNIT: MI
   response: 708076201030200697C
+- expected_values:
+    ES_ENG_ODO_RAW: 27120
+    ES_ENG_ODO_UNIT: MI
+  response: 70807620103020069F0
