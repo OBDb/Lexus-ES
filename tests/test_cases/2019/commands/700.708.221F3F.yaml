@@ -1,0 +1,29 @@
+command_id: 700.708.221F3F
+test_cases:
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 190.22
+  response: 70805621F3F04FF
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 232.16
+  response: 70805621F3F05E8
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 246.2
+  response: 70805621F3F0636
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 291.38
+  response: 70805621F3F0731
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 301.46
+  response: 70805621F3F0769
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 307.58
+  response: 70805621F3F078B
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 327.56
+  response: 70805621F3F07FA
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 338.18
+  response: 70805621F3F0835
+- expected_values:
+    ES_CAT_T_BANK_2_SENS_2: 344.3
+  response: 70805621F3F0857

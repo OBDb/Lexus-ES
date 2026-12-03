@@ -1,0 +1,32 @@
+command_id: 700.708.221627
+test_cases:
+- expected_values:
+    ES_ATF_T_PAN_V3: 83.75
+  response: 708056216277BC0
+- expected_values:
+    ES_ATF_T_PAN_V3: 85
+  response: 708056216277D00
+- expected_values:
+    ES_ATF_T_PAN_V3: 85.625
+  response: 708056216277DA0
+- expected_values:
+    ES_ATF_T_PAN_V3: 86.875
+  response: 708056216277EE0
+- expected_values:
+    ES_ATF_T_PAN_V3: 87.5
+  response: 708056216277F80
+- expected_values:
+    ES_ATF_T_PAN_V3: 88.75
+  response: 7080562162780C0
+- expected_values:
+    ES_ATF_T_PAN_V3: 90
+  response: '708056216278200'
+- expected_values:
+    ES_ATF_T_PAN_V3: 90.625
+  response: 7080562162782A0
+- expected_values:
+    ES_ATF_T_PAN_V3: 95
+  response: '708056216278700'
+- expected_values:
+    ES_ATF_T_PAN_V3: 95.625
+  response: 7080562162787A0

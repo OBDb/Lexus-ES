@@ -1,0 +1,14 @@
+command_id: 701.709.221627
+test_cases:
+- expected_values:
+    ES_ATF_T_PAN: 84.375
+  response: 709056216277C60
+- expected_values:
+    ES_ATF_T_PAN: 86.875
+  response: 709056216277EE0
+- expected_values:
+    ES_ATF_T_PAN: 90
+  response: '709056216278200'
+- expected_values:
+    ES_ATF_T_PAN: 96.875
+  response: '7090562162788E0'

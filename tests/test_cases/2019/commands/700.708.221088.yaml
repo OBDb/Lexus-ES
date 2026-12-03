@@ -1,0 +1,23 @@
+command_id: 700.708.221088
+test_cases:
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 0
+  response: '708056210880000'
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 0.00976
+  response: '708056210880001'
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 0.01953
+  response: '708056210880002'
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 0.05859
+  response: '708056210880006'
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 0.06835
+  response: '708056210880007'
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 30.6988
+  response: 708056210880C48
+- expected_values:
+    ES_EXHAUST_VVT_ANGLE_B1: 41.91792
+  response: 7080562108810C5

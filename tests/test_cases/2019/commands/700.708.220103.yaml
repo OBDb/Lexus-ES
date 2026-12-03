@@ -1,0 +1,18 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    ES_ENG_ODO_RAW: 257804
+    ES_ENG_ODO_UNIT: KM
+  response: 708076201030103EF0C
+- expected_values:
+    ES_ENG_ODO_RAW: 257808
+    ES_ENG_ODO_UNIT: KM
+  response: 708076201030103EF10
+- expected_values:
+    ES_ENG_ODO_RAW: 257809
+    ES_ENG_ODO_UNIT: KM
+  response: 708076201030103EF11
+- expected_values:
+    ES_ENG_ODO_RAW: 32973
+    ES_ENG_ODO_UNIT: MI
+  response: 70807620103020080CD

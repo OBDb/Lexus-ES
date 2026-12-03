@@ -1,0 +1,14 @@
+command_id: 700.708.221F2F
+test_cases:
+- expected_values:
+    ES_FLI: 34.90196
+  response: 70804621F2F59
+- expected_values:
+    ES_FLI: 35.29412
+  response: 70804621F2F5A
+- expected_values:
+    ES_FLI: 69.41176
+  response: 70804621F2FB1
+- expected_values:
+    ES_FLI: 74.90196
+  response: 70804621F2FBF

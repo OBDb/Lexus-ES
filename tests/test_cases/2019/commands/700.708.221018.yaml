@@ -1,0 +1,14 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    ES_INJECTOR_PORT: 2.922
+  response: 708056210180B6A
+- expected_values:
+    ES_INJECTOR_PORT: 3.075
+  response: 708056210180C03
+- expected_values:
+    ES_INJECTOR_PORT: 3.323
+  response: 708056210180CFB
+- expected_values:
+    ES_INJECTOR_PORT: 6.37
+  response: '7080562101818E2'

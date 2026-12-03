@@ -1,0 +1,18 @@
+command_id: 7C4.7CC.2121
+test_cases:
+- expected_values:
+    ES_CABIN_T: 24.25
+  response: |-
+    2121
+    7CC0361217B
+- expected_values:
+    ES_CABIN_T: 23.75
+  response: |-
+    21211
+    7CC03612179
+- expected_values:
+    ES_CABIN_T: 23.5
+  response: 7CC03612178
+- expected_values:
+    ES_CABIN_T: 35.75
+  response: 7CC036121A9

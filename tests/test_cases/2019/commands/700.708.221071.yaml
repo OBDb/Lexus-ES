@@ -1,0 +1,14 @@
+command_id: 700.708.221071
+test_cases:
+- expected_values:
+    ES_EXHAUST_VVT_TARGET_ANGLE_B1: 0
+  response: '708056210710000'
+- expected_values:
+    ES_EXHAUST_VVT_TARGET_ANGLE_B1: 11.69757
+  response: 7080562107104AE
+- expected_values:
+    ES_EXHAUST_VVT_TARGET_ANGLE_B1: 12.0979
+  response: 7080562107104D7
+- expected_values:
+    ES_EXHAUST_VVT_TARGET_ANGLE_B1: 41.24418
+  response: '708056210711080'
