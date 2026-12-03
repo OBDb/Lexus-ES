@@ -1,0 +1,22 @@
+command_id: 700.708.221059
+test_cases:
+- expected_values:
+    ES_ACCEL_PEDAL: 0
+  response: |-
+    708100A621059285128
+    7082151000000000000
+- expected_values:
+    ES_ACCEL_PEDAL: 1.40869
+  response: |-
+    708100A6210592B5429
+    7082152003D00000000
+- expected_values:
+    ES_ACCEL_PEDAL: 5.63404
+  response: |-
+    708100A621059315A29
+    708215203A600000000
+- expected_values:
+    ES_ACCEL_PEDAL: 28.87348
+  response: |-
+    708100A621059527B29
+    708215215BA00000000

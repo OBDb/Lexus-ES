@@ -1,0 +1,24 @@
+command_id: 7D0.7D8.2162
+test_cases:
+- expected_values:
+    ES_PARKING_BRAKE: 0
+  response: |-
+    2162
+    7D8056162193535
+- expected_values:
+    ES_PARKING_BRAKE: 0
+  response: |-
+    21621
+    7D8056162191D1D
+- expected_values:
+    ES_PARKING_BRAKE: 0
+  response: 7D8056162010300
+- expected_values:
+    ES_PARKING_BRAKE: 0
+  response: 7D8056162013600
+- expected_values:
+    ES_PARKING_BRAKE: 0
+  response: 7D8056162190000
+- expected_values:
+    ES_PARKING_BRAKE: 1
+  response: 7D80561621B0000

@@ -1,0 +1,11 @@
+command_id: 700.708.221017
+test_cases:
+- expected_values:
+    ES_INJ_VOL: 0
+  response: '708056210170000'
+- expected_values:
+    ES_INJ_VOL: 0.95844
+  response: 708056210170BFB
+- expected_values:
+    ES_INJ_VOL: 3.54625
+  response: 708056210172C54

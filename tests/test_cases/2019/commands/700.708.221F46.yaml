@@ -1,0 +1,26 @@
+command_id: 700.708.221F46
+test_cases:
+- expected_values:
+    ES_AMBIENT_T_700: 18
+  response: 70804621F463A
+- expected_values:
+    ES_AMBIENT_T_700: 51
+  response: 70804621F465B
+- expected_values:
+    ES_AMBIENT_T_700: 56
+  response: 70804621F4660
+- expected_values:
+    ES_AMBIENT_T_700: 58
+  response: 70804621F4662
+- expected_values:
+    ES_AMBIENT_T_700: 59
+  response: 70804621F4663
+- expected_values:
+    ES_AMBIENT_T_700: 60
+  response: 70804621F4664
+- expected_values:
+    ES_AMBIENT_T_700: 61
+  response: 70804621F4665
+- expected_values:
+    ES_AMBIENT_T_700: 62
+  response: 70804621F4666

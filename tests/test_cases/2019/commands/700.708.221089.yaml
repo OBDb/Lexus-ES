@@ -1,0 +1,20 @@
+command_id: 700.708.221089
+test_cases:
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 69.7285
+  response: 708056210892CA3
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 70.52787
+  response: 708056210892D26
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 70.77806
+  response: 708056210892D4F
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 70.80247
+  response: 708056210892D53
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 70.97943
+  response: 708056210892D70
+- expected_values:
+    ES_EXHAUST_VVT_HOLD_LEARN_B1: 72.03509
+  response: 708056210892E1D

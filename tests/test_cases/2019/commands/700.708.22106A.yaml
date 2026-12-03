@@ -1,0 +1,11 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    ES_FUEL_PUMP_DUTY_RATIO: 226.52439
+  response: 7080562106A0E83
+- expected_values:
+    ES_FUEL_PUMP_DUTY_RATIO: 265.2439
+  response: 7080562106A10FE
+- expected_values:
+    ES_FUEL_PUMP_DUTY_RATIO: 265.48781
+  response: 7080562106A1102

@@ -1,0 +1,14 @@
+command_id: 700.708.221062
+test_cases:
+- expected_values:
+    ES_EXHAUST_VVT_OCV_CONTROL_DUTY: 42.6276
+  response: 708056210621B48
+- expected_values:
+    ES_EXHAUST_VVT_OCV_CONTROL_DUTY: 45.28878
+  response: 708056210621CFC
+- expected_values:
+    ES_EXHAUST_VVT_OCV_CONTROL_DUTY: 45.31319
+  response: 708056210621D00
+- expected_values:
+    ES_EXHAUST_VVT_OCV_CONTROL_DUTY: 57.09926
+  response: 70805621062248B

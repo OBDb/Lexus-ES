@@ -1,0 +1,14 @@
+command_id: 701.709.22162B
+test_cases:
+- expected_values:
+    ES_ATF_THERMAL_DEGRAD_EST: 2055
+  response: 7090562162B0807
+- expected_values:
+    ES_ATF_THERMAL_DEGRAD_EST: 2739
+  response: 7090562162B0AB3
+- expected_values:
+    ES_ATF_THERMAL_DEGRAD_EST: 5786
+  response: 7090562162B169A
+- expected_values:
+    ES_ATF_THERMAL_DEGRAD_EST: 9701
+  response: 7090562162B25E5

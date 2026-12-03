@@ -1,0 +1,11 @@
+command_id: 700.708.22106F
+test_cases:
+- expected_values:
+    ES_INTAKE_VVT_TARGET_ANGLE_B1: 17.00932
+  response: 7080562106F06CE
+- expected_values:
+    ES_INTAKE_VVT_TARGET_ANGLE_B1: 26.96885
+  response: 7080562106F0ACA
+- expected_values:
+    ES_INTAKE_VVT_TARGET_ANGLE_B1: 29.99577
+  response: 7080562106F0C00

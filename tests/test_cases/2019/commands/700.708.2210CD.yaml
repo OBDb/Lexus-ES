@@ -1,0 +1,11 @@
+command_id: 700.708.2210CD
+test_cases:
+- expected_values:
+    ES_LFPS: 385.65
+  response: 708056210CD8F10
+- expected_values:
+    ES_LFPS: 511.05
+  response: 708056210CD93F6
+- expected_values:
+    ES_LFPS: 537.75
+  response: 708056210CD9501

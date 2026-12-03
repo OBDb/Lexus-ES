@@ -1,0 +1,20 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 741
+  response: 7080562106C02E5
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 745
+  response: 7080562106C02E9
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 746
+  response: 7080562106C02EA
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 4145
+  response: 7080562106C1031
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 13960
+  response: 7080562106C3688
+- expected_values:
+    ES_DIST_SINCE_BAT_DISC: 21815
+  response: 7080562106C5537
