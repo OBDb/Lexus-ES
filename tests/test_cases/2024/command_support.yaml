@@ -154,6 +154,7 @@ supported_commands_by_ecu:
   - 014D:MIL_TIME
   - 014E:CLR_TIME
   - 0165:GEAR_RCMD,GEAR_SUP,GPL_STAT,GPL_SUP,N/D_STAT,N/D_SUP,N/G_STAT,N/G_SUP,PTO_STAT_AUX,PTO_SUP
+  - 7E1.7E9.0104
 unsupported_commands_by_ecu:
   "700":
   - 700.708.221043:ES_EWP_RPM,ES_EWP_TARGET_VSS
@@ -252,7 +253,6 @@ unsupported_commands_by_ecu:
   - 7E0.0143:LOAD_ABS
   - 7E0.0144:EQ_RAT
   "7E1":
-  - 7E1.7E9.0104
   - 7E1.7E9.010C
   - 7E1.7E9.010D
   - 7E1.7E9.0111
