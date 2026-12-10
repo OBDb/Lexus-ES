@@ -4,8 +4,8 @@ test_cases:
     ES_ATF_T_PAN_V3: 5
   response: 708056216272D00
 - expected_values:
-    ES_ATF_T_PAN_V3: 11.875
-  response: '7080562162733E0'
+    ES_ATF_T_PAN_V3: 6.875
+  response: 708056216272EE0
 - expected_values:
     ES_ATF_T_PAN_V3: 90.625
   response: 7080562162782A0
