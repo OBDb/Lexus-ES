@@ -28,3 +28,7 @@ test_cases:
     ES_ENG_ODO_RAW: 124465
     ES_ENG_ODO_UNIT: KM
   response: '708076201030101E631'
+- expected_values:
+    ES_ENG_ODO_RAW: 124844
+    ES_ENG_ODO_UNIT: KM
+  response: 708076201030101E7AC
