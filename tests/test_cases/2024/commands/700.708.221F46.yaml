@@ -1,6 +1,9 @@
 command_id: 700.708.221F46
 test_cases:
 - expected_values:
+    ES_AMBIENT_T_700: 9
+  response: 70804621F4631
+- expected_values:
     ES_AMBIENT_T_700: 19
   response: 70804621F463B
 - expected_values:
